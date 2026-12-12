@@ -1,7 +1,7 @@
 {
   "name": "@homeofthings/nestjs-config",
   "description": "HomeOfThings - NestJs config: a configuration service for NestJs based on 'node-config'",
-  "version": "2.2.5",
+  "version": "2.2.6",
   "keywords": [
     "nestjs",
     "nest",
@@ -30,8 +30,8 @@
   },
   "homepage": "https://github.com/gms1/HomeOfThings",
   "dependencies": {
-    "@homeofthings/nestjs-utils": "~2.1.5",
-    "@homeofthings/node-utils": "~1.0.8",
+    "@homeofthings/nestjs-utils": "~2.1.6",
+    "@homeofthings/node-utils": "~1.0.9",
     "tslib": "^2.9.1"
   },
   "peerDependencies": {

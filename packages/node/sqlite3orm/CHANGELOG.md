@@ -1,5 +1,9 @@
 # CHANGELOG for sqlite3orm
 
+## 3.1.4
+
+- maintenance release
+
 ## 3.1.3
 
 - maintenance release

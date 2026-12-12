@@ -1,5 +1,9 @@
 # CHANGELOG for @homeofthings/nestjs-config
 
+## 2.2.6
+
+- maintenance release
+
 ## 2.2.5
 
 - maintenance release

@@ -1,6 +1,6 @@
 {
   "name": "@homeofthings/node-utils",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "HomeOfThings - Node Utils: various utilities and common types",
   "keywords": [
     "lru-cache",

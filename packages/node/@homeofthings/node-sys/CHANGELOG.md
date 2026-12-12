@@ -1,5 +1,9 @@
 # CHANGELOG for @homeofthings/node-sys
 
+## 1.0.9
+
+- maintenance release
+
 ## 1.0.8
 
 - maintenance release
